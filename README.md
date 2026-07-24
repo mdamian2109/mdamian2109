@@ -8,6 +8,12 @@ Currently, I'm focusing on backend development.
 -  Interested in **Backend Development**, **Mobile Development**, and **Databases**
 -  Always looking to improve my coding skills and build meaningful projects
 
+##  Featured Projects
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mdamian2109&repo=gymlife&theme=github_dark)](https://github.com/mdamian2109/gymlife)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mdamian2109&repo=controladortienda&theme=github_dark)](https://github.com/mdamian2109/controladortienda)
+
 <h3 align="left"> Connect with me</h3>
 
 <p align="left">
