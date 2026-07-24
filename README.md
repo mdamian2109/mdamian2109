@@ -73,7 +73,7 @@ Currently, I'm focusing on backend development while exploring Flutter for cross
 
 ## 📌 Current Goals
 
-- 📚 Deepen my understanding of Software Architecture
-- ⚙️ Build scalable backend applications with Spring Boot
-- 📱 Create full-stack and cross-platform mobile projects
-- 🌍 Contribute to open-source projects
+-  Deepen my understanding of Software Architecture
+-  Build scalable backend applications
+-  Create full-stack and cross-platform mobile projects
+-  Contribute to open-source projects
