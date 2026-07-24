@@ -10,9 +10,21 @@ Currently, I'm focusing on backend development.
 
 ##  Featured Projects
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mdamian2109&repo=gymlife&theme=github_dark)](https://github.com/mdamian2109/gymlife)
+###  GymLife
+Flutter application for workout tracking, BMI calculation, rest timer, and diet recommendations.
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mdamian2109&repo=controladortienda&theme=github_dark)](https://github.com/mdamian2109/controladortienda)
+**Tech Stack:** Flutter · Dart · SQLite
+
+🔗 https://github.com/mdamian2109/gymlife
+
+---
+
+###  Store Controller
+Java application for managing products and inventory in a store.
+
+**Tech Stack:** Java
+
+🔗 https://github.com/mdamian2109/controladortienda
 
 <h3 align="left"> Connect with me</h3>
 
