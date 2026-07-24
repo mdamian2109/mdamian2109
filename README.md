@@ -4,11 +4,11 @@
 I'm a Software Engineering student passionate about building software and continuously learning new technologies.
 Currently, I'm focusing on backend development with Java and Spring Boot while exploring Flutter for cross-platform applications.
 
-- 🌱 Currently learning **REST APIs** and **Software Architecture**
-- 💻 Interested in **Backend Development**, **Mobile Development**, and **Databases**
-- 🚀 Always looking to improve my coding skills and build meaningful projects
+-  Currently learning **REST APIs** and **Software Architecture**
+-  Interested in **Backend Development**, **Mobile Development**, and **Databases**
+-  Always looking to improve my coding skills and build meaningful projects
 
-<h3 align="left">📫 Connect with me</h3>
+<h3 align="left"> Connect with me</h3>
 
 <p align="left">
 <a href="https://twitter.com/spar2023" target="_blank">
@@ -19,7 +19,7 @@ Currently, I'm focusing on backend development with Java and Spring Boot while e
 </a>
 </p>
 
-<h3 align="left">🛠️ Technologies</h3>
+<h3 align="left"> Technologies</h3>
 
 <h4>Languages</h4>
 <p align="left">
