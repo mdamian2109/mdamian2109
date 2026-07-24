@@ -71,7 +71,7 @@ Currently, I'm focusing on backend development.
   </a>
 </p>
 
-## 📌 Current Goals
+##  Current Goals
 
 -  Deepen my understanding of Software Architecture
 -  Build scalable backend applications
