@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Miguel</h1>
-<h3 align="center">Software Engineering student from Mexico</h3>
+<h3 align="center">Software Engineering Student from Mexico 🇲🇽</h3>
 
-I'm a Software Engineering student who enjoys building applications and learning new technologies.
-Currently, I'm focused on backend development with Java and Spring Boot while also exploring Flutter for cross-platform applications.
+I'm a Software Engineering student passionate about building software and continuously learning new technologies.
+Currently, I'm focusing on backend development with Java and Spring Boot while exploring Flutter for cross-platform applications.
 
-- 🌱 Currently learning **REST APIs, and software architecture**
-- 💻 Interested in **Backend Development, Mobile Development, and Databases**
-- 🚀 Always looking to improve my coding skills and build useful projects
+- 🌱 Currently learning **REST APIs** and **Software Architecture**
+- 💻 Interested in **Backend Development**, **Mobile Development**, and **Databases**
+- 🚀 Always looking to improve my coding skills and build meaningful projects
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">📫 Connect with me</h3>
 
 <p align="left">
 <a href="https://twitter.com/spar2023" target="_blank">
@@ -21,7 +21,7 @@ Currently, I'm focused on backend development with Java and Spring Boot while al
 
 <h3 align="left">🛠️ Technologies</h3>
 
-#### Languages
+<h4>Languages</h4>
 <p align="left">
   <a href="https://www.java.com" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
@@ -34,21 +34,21 @@ Currently, I'm focused on backend development with Java and Spring Boot while al
   </a>
 </p>
 
-#### Backend
+<h4>Backend</h4>
 <p align="left">
   <a href="https://spring.io/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/>
   </a>
 </p>
 
-#### Mobile
+<h4>Mobile</h4>
 <p align="left">
   <a href="https://flutter.dev" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40"/>
   </a>
 </p>
 
-#### Databases
+<h4>Databases</h4>
 <p align="left">
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
@@ -58,7 +58,7 @@ Currently, I'm focused on backend development with Java and Spring Boot while al
   </a>
 </p>
 
-#### Tools
+<h4>Tools</h4>
 <p align="left">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
@@ -70,7 +70,10 @@ Currently, I'm focused on backend development with Java and Spring Boot while al
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
   </a>
 </p>
+
 ## 📌 Current Goals
-- Improve my software architecture knowledge
-- Create full-stack and mobile projects
-- Learn Docker and deployment
+
+- 📚 Deepen my understanding of Software Architecture
+- ⚙️ Build scalable backend applications with Spring Boot
+- 📱 Create full-stack and cross-platform mobile projects
+- 🌍 Contribute to open-source projects
