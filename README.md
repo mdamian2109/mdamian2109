@@ -22,7 +22,7 @@ Flutter application for workout tracking, BMI calculation, rest timer, and diet 
 ###  Store Controller
 Java application for managing products and inventory in a store.
 
-**Tech Stack:** Java
+**Tech Stack:** Java · MySQL
 
 🔗 https://github.com/mdamian2109/controladortienda
 
