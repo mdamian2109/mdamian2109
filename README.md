@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineering Student from Mexico 🇲🇽</h3>
 
 I'm a Software Engineering student passionate about building software and continuously learning new technologies.
-Currently, I'm focusing on backend development with Java and Spring Boot while exploring Flutter for cross-platform applications.
+Currently, I'm focusing on backend development while exploring Flutter for cross-platform applications.
 
 -  Currently learning **REST APIs** and **Software Architecture**
 -  Interested in **Backend Development**, **Mobile Development**, and **Databases**
